@@ -1,0 +1,471 @@
+<!doctype html>
+<html lang="pl" data-bs-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HALA 09 — Studio Detailingu i Sklep z Kosmetykami | Kraków</title>
+  <meta name="description" content="HALA 09 w Krakowie: korekta lakieru, powłoki ceramiczne, czyszczenie wnętrza oraz sklep z kosmetykami do aut i poradniki detailingowe.">
+
+  <!-- Open Graph (K2) -->
+  <meta property="og:title" content="HALA 09 — Studio Detailingu i Sklep z Kosmetykami">
+  <meta property="og:description" content="Profesjonalny detailing samochodowy w Krakowie oraz sprawdzona chemia i akcesoria do pielęgnacji lakieru i wnętrza.">
+  <meta property="og:image" content="https://artur1898.github.io/Studia-RWD/img/hero-hala09.jpg">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pl_PL">
+
+  <!-- Google Fonts (K12) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5.3.9 CSS CDN (K10) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+
+  <!-- Jedyny arkusz własnych stylów (K15) -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Dane strukturalne JSON-LD (K3) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "HALA 09 — Studio Detailingu & Sklep z Kosmetykami",
+    "description": "Studio detailingu samochodowego i sklep internetowy z kosmetykami do aut w Krakowie. Korekta lakieru, powłoki ceramiczne, pielęgnacja wnętrza i chemia detailingowa.",
+    "url": "https://artur1898.github.io/Studia-RWD/",
+    "image": "https://artur1898.github.io/Studia-RWD/img/hero-hala09.jpg",
+    "telephone": "+48120000944",
+    "email": "kontakt@hala09.pl",
+    "priceRange": "$$",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "ul. Przemysłowa 44",
+      "addressLocality": "Kraków",
+      "postalCode": "30-701",
+      "addressCountry": "PL"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Saturday"],
+        "opens": "09:00",
+        "closes": "14:00"
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Przejdź do treści głównej</a>
+
+  <!-- HEADER_START (kopiuj 1:1 na wszystkie 11 stron — K14) -->
+  <header class="sticky-top">
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-hala" aria-label="Nawigacja główna">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">
+          <span class="brand-num">09</span>
+          <span>HALA 09</span>
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#mainNavbar"
+          aria-controls="mainNavbar"
+          aria-expanded="false"
+          aria-label="Otwórz lub zamknij menu nawigacji"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNavbar">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1 mt-3 mt-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="index.html">Strona główna</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="blog.html">Blog</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="sklep.html">Sklep</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="kontakt.html">Kontakt</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="konto.html">Konto</a>
+            </li>
+            <li class="nav-item ms-lg-2 mt-2 mt-lg-0">
+              <a class="btn btn-accent btn-cart" href="koszyk.html">Koszyk</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <!-- HEADER_END -->
+
+  <main id="main-content">
+    <!-- 1. HERO Z CTA -->
+    <section class="hero-hala" aria-labelledby="hero-heading">
+      <div class="container">
+        <div class="row align-items-center g-4 g-lg-5">
+          <div class="col-12 col-lg-6">
+            <span class="section-eyebrow">Kraków · Studio &amp; Sklep</span>
+            <h1 id="hero-heading" class="hero-title">Surowy beton. Perfekcyjny lakier.</h1>
+            <p class="lead text-muted-custom mb-4">
+              HALA 09 to studio detailingu bez lania wody oraz sklep z chemią samochodową, którą sami katujemy każdego dnia przy korektach lakieru i powłokach ceramicznych.
+            </p>
+            <div class="d-flex flex-column flex-sm-row gap-3">
+              <a class="btn btn-accent" href="sklep.html">Przejdź do sklepu</a>
+              <a class="btn btn-outline-industrial" href="#oferta">Zobacz usługi</a>
+            </div>
+          </div>
+          <div class="col-12 col-lg-6">
+            <figure class="hero-media m-0">
+              <img
+                src="img/hero-hala09.jpg"
+                alt="Ciemny samochód podczas korekty lakieru w industrialnym studiu detailingu HALA 09"
+                class="img-fluid"
+                width="1200"
+                height="750"
+              >
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. O NAS -->
+    <section id="o-nas" class="section-pad bg-surface border-bottom border-industrial" aria-labelledby="o-nas-heading">
+      <div class="container">
+        <div class="row align-items-center g-4 g-lg-5">
+          <div class="col-12 col-lg-6 order-2 order-lg-1">
+            <div class="about-media">
+              <img
+                src="img/o-nas-korekta.jpg"
+                alt="Technik detailingu pracujący maszyną polerską na masce samochodu"
+                class="img-fluid"
+                width="960"
+                height="720"
+              >
+            </div>
+          </div>
+          <div class="col-12 col-lg-6 order-1 order-lg-2">
+            <span class="section-eyebrow">O nas</span>
+            <h2 id="o-nas-heading" class="section-title">Robimy to, co działa na lakierze</h2>
+            <div class="section-header-line"></div>
+            <p class="text-muted-custom mb-3">
+              Zaczęliśmy od dwustanowiskowego garażu w przemysłowej części Krakowa. Dziś w HALI 09 łączymy twarde rzemiosło z własną półką kosmetyków — na sklep trafiają wyłącznie preparaty przetestowane na rzeczywistych zabrudzeniach drogowych, a nie pod lampą marketingową.
+            </p>
+            <p class="text-muted-custom mb-4">
+              Niezależnie od tego, czy oddajesz nam auto na pełną korektę, czy kompletujesz dwa wiadra i separator brudu do sobotniego mycia — dostajesz konkretne parametry, bez zgadywania.
+            </p>
+            <div class="row g-3">
+              <div class="col-6 col-sm-4">
+                <div class="stat-box h-100">
+                  <span class="stat-number">420+</span>
+                  <span class="small text-muted-custom">aut po korekcie</span>
+                </div>
+              </div>
+              <div class="col-6 col-sm-4">
+                <div class="stat-box h-100">
+                  <span class="stat-number">5 lat</span>
+                  <span class="small text-muted-custom">gwarancji powłoki</span>
+                </div>
+              </div>
+              <div class="col-12 col-sm-4">
+                <div class="stat-box h-100">
+                  <span class="stat-number">24 h</span>
+                  <span class="small text-muted-custom">wysyłka chemii</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. OFERTA (USŁUGI STUDIA) -->
+    <section id="oferta" class="section-pad border-bottom border-industrial" aria-labelledby="oferta-heading">
+      <div class="container">
+        <div class="row mb-4 align-items-end g-3">
+          <div class="col-12 col-md-8">
+            <span class="section-eyebrow">Oferta studia</span>
+            <h2 id="oferta-heading" class="section-title mb-0">Usługi detailingowe</h2>
+          </div>
+          <div class="col-12 col-md-4 text-md-end">
+            <a class="btn btn-outline-industrial" href="kontakt.html">Umów termin</a>
+          </div>
+        </div>
+        <div class="section-header-line"></div>
+        <div class="row g-4">
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card card-hala h-100">
+              <div class="card-body d-flex flex-column p-4">
+                <div class="mb-3">
+                  <span class="badge badge-industrial">Pakiet 01</span>
+                </div>
+                <h3 class="card-title">Korekta lakieru</h3>
+                <p class="card-text flex-grow-1">
+                  Jedno-, dwu- lub wieloetapowe polerowanie maszynowe usuwające zmatowienia, mikrorysy i ślady po szczotkach. Pomiar grubości powłoki przed startem.
+                </p>
+                <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 pt-3 border-top border-industrial">
+                  <span class="card-price">od 950 zł</span>
+                  <a class="btn btn-outline-industrial" href="kontakt.html">Zapytaj</a>
+                </div>
+              </div>
+            </article>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card card-hala h-100">
+              <div class="card-body d-flex flex-column p-4">
+                <div class="mb-3">
+                  <span class="badge badge-industrial">Pakiet 02</span>
+                </div>
+                <h3 class="card-title">Powłoka ceramiczna</h3>
+                <p class="card-text flex-grow-1">
+                  Ochrona lakieru, felg i szyb przed solą drogową, promieniowaniem UV oraz chemią myjni. Hydrofobowość i szklisty połysk na lata.
+                </p>
+                <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 pt-3 border-top border-industrial">
+                  <span class="card-price">od 1 600 zł</span>
+                  <a class="btn btn-outline-industrial" href="kontakt.html">Zapytaj</a>
+                </div>
+              </div>
+            </article>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card card-hala h-100">
+              <div class="card-body d-flex flex-column p-4">
+                <div class="mb-3">
+                  <span class="badge badge-industrial">Pakiet 03</span>
+                </div>
+                <h3 class="card-title">Detailing wnętrza</h3>
+                <p class="card-text flex-grow-1">
+                  Pranie ekstrakcyjne tapicerki, czyszczenie i impregnacja skór, dezynfekcja parowa nawiewów oraz zabezpieczenie plastików matowym dressingiem.
+                </p>
+                <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 pt-3 border-top border-industrial">
+                  <span class="card-price">od 450 zł</span>
+                  <a class="btn btn-outline-industrial" href="kontakt.html">Zapytaj</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. WYRÓŻNIONE PRODUKTY -->
+    <section id="produkty" class="section-pad bg-surface border-bottom border-industrial" aria-labelledby="produkty-heading">
+      <div class="container">
+        <div class="row mb-4 align-items-end g-3">
+          <div class="col-12 col-md-8">
+            <span class="section-eyebrow">Sklep online</span>
+            <h2 id="produkty-heading" class="section-title mb-0">Wyróżnione kosmetyki</h2>
+          </div>
+          <div class="col-12 col-md-4 text-md-end">
+            <a class="btn btn-accent" href="sklep.html">Cały katalog</a>
+          </div>
+        </div>
+        <div class="section-header-line"></div>
+        <div class="row g-4">
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card card-hala h-100">
+              <img
+                src="img/prod-piana.jpg"
+                alt="Butelka aktywnej piany zasadowej HALA 09 Alkali Foam 1 L"
+                class="card-img-top"
+                width="800"
+                height="500"
+              >
+              <div class="card-body d-flex flex-column p-4">
+                <span class="badge badge-industrial align-self-start mb-2">Mycie wstępne</span>
+                <h3 class="card-title">Alkali Foam 1 L</h3>
+                <p class="card-text flex-grow-1">
+                  Gęsta piana aktywna do rozpuszczania filmu drogowego i owadów przed myciem ręcznym.
+                </p>
+                <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 pt-3 border-top border-industrial">
+                  <span class="card-price">59,00 zł</span>
+                  <a class="btn btn-accent" href="produkt.html">Zobacz</a>
+                </div>
+              </div>
+            </article>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card card-hala h-100">
+              <img
+                src="img/prod-szampon.jpg"
+                alt="Szampon samochodowy o neutralnym pH Neutral Wash 500 ml"
+                class="card-img-top"
+                width="800"
+                height="500"
+              >
+              <div class="card-body d-flex flex-column p-4">
+                <span class="badge badge-industrial align-self-start mb-2">Mycie właściwe</span>
+                <h3 class="card-title">Neutral Wash 500 ml</h3>
+                <p class="card-text flex-grow-1">
+                  Skoncentrowany szampon pH 7 z wysokim poślizgiem. Bezpieczny dla wosków i powłok ceramicznych.
+                </p>
+                <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 pt-3 border-top border-industrial">
+                  <span class="card-price">45,00 zł</span>
+                  <a class="btn btn-accent" href="produkt.html">Zobacz</a>
+                </div>
+              </div>
+            </article>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card card-hala h-100">
+              <img
+                src="img/prod-wosk.jpg"
+                alt="Syntetyczny sealant w sprayu Quartz Seal 500 ml"
+                class="card-img-top"
+                width="800"
+                height="500"
+              >
+              <div class="card-body d-flex flex-column p-4">
+                <span class="badge badge-industrial align-self-start mb-2">Zabezpieczenie</span>
+                <h3 class="card-title">Quartz Seal 500 ml</h3>
+                <p class="card-text flex-grow-1">
+                  Szybkie zabezpieczenie kwarcowe na mokro lub sucho. Przyciemnia lakier i zrzuca wodę do 3 miesięcy.
+                </p>
+                <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 pt-3 border-top border-industrial">
+                  <span class="card-price">79,00 zł</span>
+                  <a class="btn btn-accent" href="produkt.html">Zobacz</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. ZAJAWKI 3 WPISÓW Z BLOGA -->
+    <section id="blog" class="section-pad" aria-labelledby="blog-heading">
+      <div class="container">
+        <div class="row mb-4 align-items-end g-3">
+          <div class="col-12 col-md-8">
+            <span class="section-eyebrow">Poradnik</span>
+            <h2 id="blog-heading" class="section-title mb-0">Ostatnie wpisy z bloga</h2>
+          </div>
+          <div class="col-12 col-md-4 text-md-end">
+            <a class="btn btn-outline-industrial" href="blog.html">Wszystkie wpisy</a>
+          </div>
+        </div>
+        <div class="section-header-line"></div>
+        <div class="row g-4">
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card card-hala h-100">
+              <img
+                src="img/blog-1.jpg"
+                alt="Dwa wiadra z separatorem brudu przygotowane do mycia samochodu"
+                class="card-img-top"
+                width="800"
+                height="500"
+              >
+              <div class="card-body d-flex flex-column p-4">
+                <p class="small text-muted-custom mb-2">Poradnik · 12 min czytania</p>
+                <h3 class="card-title">Mycie na dwa wiadra bez marketingowych bajek</h3>
+                <p class="card-text flex-grow-1">
+                  Dlaczego separator brudu i rękawica z mikrofibry ratują lakier bardziej niż najdroższy szampon na półce.
+                </p>
+                <a class="btn btn-outline-industrial align-self-start mt-3" href="single.html">Czytaj wpis</a>
+              </div>
+            </article>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card card-hala h-100">
+              <img
+                src="img/blog-2.jpg"
+                alt="Krople wody na masce samochodu zabezpieczonej powłoką ceramiczną"
+                class="card-img-top"
+                width="800"
+                height="500"
+              >
+              <div class="card-body d-flex flex-column p-4">
+                <p class="small text-muted-custom mb-2">Ochrona lakieru · 8 min czytania</p>
+                <h3 class="card-title">Wosk, sealant czy ceramika — co wybrać na zimę</h3>
+                <p class="card-text flex-grow-1">
+                  Porównanie realnej trwałości na polskiej soli drogowej, budżetu i czasu przygotowania powierzchni.
+                </p>
+                <a class="btn btn-outline-industrial align-self-start mt-3" href="single.html">Czytaj wpis</a>
+              </div>
+            </article>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card card-hala h-100">
+              <img
+                src="img/blog-3.jpg"
+                alt="Czyszczenie skórzanej tapicerki samochodowej miękkim pędzelkiem"
+                class="card-img-top"
+                width="800"
+                height="500"
+              >
+              <div class="card-body d-flex flex-column p-4">
+                <p class="small text-muted-custom mb-2">Wnętrze · 6 min czytania</p>
+                <h3 class="card-title">Jasne skóry w codziennym aucie: jak ich nie zabić</h3>
+                <p class="card-text flex-grow-1">
+                  Prosta rutyna czyszczenia i impregnacji, która usuwa przebarwienia po jeansach bez nabłyszczania foteli.
+                </p>
+                <a class="btn btn-outline-industrial align-self-start mt-3" href="single.html">Czytaj wpis</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER_START (kopiuj 1:1 na wszystkie 11 stron — K14) -->
+  <footer class="footer-hala">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-12 col-lg-4">
+          <p class="footer-heading">HALA 09</p>
+          <p class="text-muted-custom mb-2">
+            Studio detailingu samochodowego i sklep z kosmetykami do pielęgnacji lakieru oraz wnętrza.
+          </p>
+          <p class="text-muted-custom small mb-0">
+            ul. Przemysłowa 44, 30-701 Kraków<br>
+            tel. +48 12 000 09 44 · kontakt@hala09.pl
+          </p>
+        </div>
+        <div class="col-6 col-md-4 col-lg-2">
+          <p class="footer-heading">Serwis</p>
+          <ul class="list-unstyled mb-0">
+            <li><a class="footer-link" href="index.html">Strona główna</a></li>
+            <li><a class="footer-link" href="blog.html">Blog</a></li>
+            <li><a class="footer-link" href="sklep.html">Sklep</a></li>
+            <li><a class="footer-link" href="kontakt.html">Kontakt</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3">
+          <p class="footer-heading">Klient</p>
+          <ul class="list-unstyled mb-0">
+            <li><a class="footer-link" href="koszyk.html">Koszyk</a></li>
+            <li><a class="footer-link" href="zamowienie.html">Zamówienie</a></li>
+            <li><a class="footer-link" href="konto.html">Moje konto</a></li>
+            <li><a class="footer-link" href="polityka-prywatnosci.html">Polityka prywatności</a></li>
+          </ul>
+        </div>
+        <div class="col-12 col-md-4 col-lg-3">
+          <p class="footer-heading">Godziny pracy</p>
+          <p class="text-muted-custom small mb-1">Poniedziałek – piątek: 08:00 – 18:00</p>
+          <p class="text-muted-custom small mb-0">Sobota: 09:00 – 14:00</p>
+        </div>
+      </div>
+      <div class="footer-bottom d-flex flex-column flex-sm-row justify-content-between gap-2">
+        <span>© 2026 HALA 09 — Projekt edukacyjny (RWD, Bootstrap 5.3)</span>
+        <span>Strona główna i katalog usług</span>
+      </div>
+    </div>
+  </footer>
+  <!-- FOOTER_END -->
+
+  <!-- Bootstrap 5.3.9 JS Bundle CDN (K6, K10) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+</body>
+</html>
