@@ -1,0 +1,498 @@
+<!doctype html>
+<html lang="pl" data-bs-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blog i poradniki detailingowe — HALA 09 | Kraków</title>
+  <meta name="description" content="Praktyczne poradniki studia HALA 09: mycie na dwa wiadra, dekontaminacja, korekta lakieru, powłoki ceramiczne, felgi oraz pielęgnacja jasnej skóry.">
+
+  <!-- Open Graph (K2) -->
+  <meta property="og:title" content="Blog i poradniki detailingowe — HALA 09">
+  <meta property="og:description" content="Konkretna wiedza z hali bez marketingowego lania wody: sprawdzone procedury mycia, korekty i ochrony lakieru.">
+  <meta property="og:image" content="https://artur1898.github.io/Studia-RWD/img/blog-1.jpg">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pl_PL">
+
+  <!-- Google Fonts (K12) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5.3.9 CSS CDN (K10) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+
+  <!-- Jedyny arkusz własnych stylów (K15) -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Dane strukturalne JSON-LD (K3) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "HALA 09 — Blog i Poradnik Detailingu",
+    "description": "Sekcja poradnikowa studia detailingu i sklepu HALA 09 w Krakowie z artykułami o myciu, korekcie lakieru, powłokach ceramicznych i czyszczeniu wnętrza.",
+    "url": "https://artur1898.github.io/Studia-RWD/blog.html",
+    "image": "https://artur1898.github.io/Studia-RWD/img/blog-1.jpg",
+    "telephone": "+48120000944",
+    "email": "kontakt@hala09.pl",
+    "priceRange": "$$",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "ul. Przemysłowa 44",
+      "addressLocality": "Kraków",
+      "postalCode": "30-701",
+      "addressCountry": "PL"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Saturday"],
+        "opens": "09:00",
+        "closes": "14:00"
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Przejdź do treści głównej</a>
+
+  <!-- HEADER_START (kopiuj 1:1 na wszystkie 11 stron — K14) -->
+  <header class="sticky-top">
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-hala" aria-label="Nawigacja główna">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">
+          <span class="brand-num">09</span>
+          <span>HALA 09</span>
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#mainNavbar"
+          aria-controls="mainNavbar"
+          aria-expanded="false"
+          aria-label="Otwórz lub zamknij menu nawigacji"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNavbar">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1 mt-3 mt-lg-0">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Strona główna</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="blog.html">Blog</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="sklep.html">Sklep</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="kontakt.html">Kontakt</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="konto.html">Konto</a>
+            </li>
+            <li class="nav-item ms-lg-2 mt-2 mt-lg-0">
+              <a class="btn btn-accent btn-cart" href="koszyk.html">Koszyk</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <!-- HEADER_END -->
+
+  <main id="main-content">
+    <!-- NAGŁÓWEK PODSTRONY -->
+    <section class="page-hero" aria-labelledby="blog-page-heading">
+      <div class="container">
+        <nav aria-label="Ścieżka nawigacji">
+          <ol class="breadcrumb breadcrumb-hala">
+            <li class="breadcrumb-item"><a href="index.html">Strona główna</a></li>
+            <li class="breadcrumb-item active" aria-current="page">Blog</li>
+          </ol>
+        </nav>
+        <span class="section-eyebrow">Poradnik z hali</span>
+        <h1 id="blog-page-heading" class="page-hero-title">Blog detailingowy</h1>
+        <p class="lead text-muted-custom mb-0">
+          Sprawdzone procedury mycia, dekontaminacji, korekty lakieru i pielęgnacji wnętrza — prosto ze stanowisk HALI 09.
+        </p>
+      </div>
+    </section>
+
+    <!-- LISTA WPISÓW + PASEK BOCZNY -->
+    <section class="section-pad" aria-label="Wpisy blogowe i filtry">
+      <div class="container">
+        <div class="row g-4 g-lg-5">
+          <!-- Kolumna główna: min. 6 kart wpisów -->
+          <div class="col-12 col-lg-8">
+            <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-4">
+              <p class="text-muted-custom mb-0" id="blog-results-info" aria-live="polite">Wyświetlanie: 6 wpisów</p>
+              <a class="btn btn-outline-industrial d-none" id="blog-reset-btn" href="blog.html">Wyczyść filtr</a>
+            </div>
+
+            <div class="row g-4" id="blog-grid">
+              <!-- Wpis 1 -->
+              <div class="col-12 col-md-6" data-category="poradnik" data-title="Mycie na dwa wiadra bez marketingowych bajek separator brudu mikrofibra szampon">
+                <article class="card card-hala h-100">
+                  <img
+                    src="img/blog-1.jpg"
+                    alt="Dwa wiadra z separatorem brudu przygotowane do mycia samochodu"
+                    class="card-img-top"
+                    width="800"
+                    height="500"
+                  >
+                  <div class="card-body d-flex flex-column p-4">
+                    <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-2">
+                      <span class="badge badge-industrial">Poradnik</span>
+                      <span class="small text-muted-custom">14 gru 2026 · 12 min</span>
+                    </div>
+                    <h2 class="card-blog-title">Mycie na dwa wiadra bez marketingowych bajek</h2>
+                    <p class="card-text flex-grow-1">
+                      Dlaczego separator brudu i rękawica z mikrofibry ratują lakier bardziej niż najdroższy szampon na półce.
+                    </p>
+                    <a class="btn btn-outline-industrial align-self-start mt-3" href="single.html">Czytaj wpis</a>
+                  </div>
+                </article>
+              </div>
+
+              <!-- Wpis 2 -->
+              <div class="col-12 col-md-6" data-category="ochrona" data-title="Wosk sealant czy ceramika co wybrać na zimę sól drogowa powłoka trwałość">
+                <article class="card card-hala h-100">
+                  <img
+                    src="img/blog-2.jpg"
+                    alt="Krople wody na masce samochodu zabezpieczonej powłoką ceramiczną"
+                    class="card-img-top"
+                    width="800"
+                    height="500"
+                  >
+                  <div class="card-body d-flex flex-column p-4">
+                    <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-2">
+                      <span class="badge badge-industrial">Ochrona lakieru</span>
+                      <span class="small text-muted-custom">08 gru 2026 · 8 min</span>
+                    </div>
+                    <h2 class="card-blog-title">Wosk, sealant czy ceramika — co wybrać na zimę</h2>
+                    <p class="card-text flex-grow-1">
+                      Porównanie realnej trwałości na polskiej soli drogowej, budżetu i czasu przygotowania powierzchni.
+                    </p>
+                    <a class="btn btn-outline-industrial align-self-start mt-3" href="single.html">Czytaj wpis</a>
+                  </div>
+                </article>
+              </div>
+
+              <!-- Wpis 3 -->
+              <div class="col-12 col-md-6" data-category="wnetrze" data-title="Jasne skóry w codziennym aucie jak ich nie zabić czyszczenie impregnacja jeansy fotele">
+                <article class="card card-hala h-100">
+                  <img
+                    src="img/blog-3.jpg"
+                    alt="Czyszczenie skórzanej tapicerki samochodowej miękkim pędzelkiem"
+                    class="card-img-top"
+                    width="800"
+                    height="500"
+                  >
+                  <div class="card-body d-flex flex-column p-4">
+                    <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-2">
+                      <span class="badge badge-industrial">Wnętrze</span>
+                      <span class="small text-muted-custom">02 gru 2026 · 6 min</span>
+                    </div>
+                    <h2 class="card-blog-title">Jasne skóry w codziennym aucie: jak ich nie zabić</h2>
+                    <p class="card-text flex-grow-1">
+                      Prosta rutyna czyszczenia i impregnacji, która usuwa przebarwienia po jeansach bez nabłyszczania foteli.
+                    </p>
+                    <a class="btn btn-outline-industrial align-self-start mt-3" href="single.html">Czytaj wpis</a>
+                  </div>
+                </article>
+              </div>
+
+              <!-- Wpis 4 -->
+              <div class="col-12 col-md-6" data-category="dekontaminacja" data-title="Dekontaminacja lakieru deironizer tar glue smoła glinka opiłki metaliczne">
+                <article class="card card-hala h-100">
+                  <img
+                    src="img/blog-4.jpg"
+                    alt="Grafika poradnika o dekontaminacji lakieru za pomocą deironizera i glinki"
+                    class="card-img-top"
+                    width="800"
+                    height="500"
+                  >
+                  <div class="card-body d-flex flex-column p-4">
+                    <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-2">
+                      <span class="badge badge-industrial">Dekontaminacja</span>
+                      <span class="small text-muted-custom">25 lis 2026 · 9 min</span>
+                    </div>
+                    <h2 class="card-blog-title">Dekontaminacja: iron, smoła i glinka krok po kroku</h2>
+                    <p class="card-text flex-grow-1">
+                      Kiedy użyć deironizera, dlaczego smołę rozpuszczasz chemią zamiast szorować i jak nie narobić rys glinką.
+                    </p>
+                    <a class="btn btn-outline-industrial align-self-start mt-3" href="single.html">Czytaj wpis</a>
+                  </div>
+                </article>
+              </div>
+
+              <!-- Wpis 5 -->
+              <div class="col-12 col-md-6" data-category="korekta" data-title="Jednoetapowa korekta lakieru one step dwuetapowa polerowanie rysy">
+                <article class="card card-hala h-100">
+                  <img
+                    src="img/blog-5.jpg"
+                    alt="Grafika artykułu o jednoetapowej korekcie lakieru one step"
+                    class="card-img-top"
+                    width="800"
+                    height="500"
+                  >
+                  <div class="card-body d-flex flex-column p-4">
+                    <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-2">
+                      <span class="badge badge-industrial">Korekta lakieru</span>
+                      <span class="small text-muted-custom">19 lis 2026 · 10 min</span>
+                    </div>
+                    <h2 class="card-blog-title">One step czy dwuetap — ile lakieru warto ciąć</h2>
+                    <p class="card-text flex-grow-1">
+                      Jak dobrać etap korekty do codziennego auta, żeby odzyskać głębię koloru i zostawić bezpieczny zapas bezbarwnego.
+                    </p>
+                    <a class="btn btn-outline-industrial align-self-start mt-3" href="single.html">Czytaj wpis</a>
+                  </div>
+                </article>
+              </div>
+
+              <!-- Wpis 6 -->
+              <div class="col-12 col-md-6" data-category="felgi" data-title="Czyszczenie felg opony deironizer kwas zasada piana szczotka">
+                <article class="card card-hala h-100">
+                  <img
+                    src="img/blog-6.jpg"
+                    alt="Grafika poradnika o czyszczeniu felg i doborze chemii do kół"
+                    class="card-img-top"
+                    width="800"
+                    height="500"
+                  >
+                  <div class="card-body d-flex flex-column p-4">
+                    <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-2">
+                      <span class="badge badge-industrial">Felgi i opony</span>
+                      <span class="small text-muted-custom">11 lis 2026 · 7 min</span>
+                    </div>
+                    <h2 class="card-blog-title">Czyszczenie felg bez przypalenia: kwas czy zasada</h2>
+                    <p class="card-text flex-grow-1">
+                      Który środek bezpiecznie zbiera pył z klocków na polerowanym rancie, a kiedy trzeba sięgnąć po mocniejszą chemię.
+                    </p>
+                    <a class="btn btn-outline-industrial align-self-start mt-3" href="single.html">Czytaj wpis</a>
+                  </div>
+                </article>
+              </div>
+            </div>
+
+            <!-- Stan pusty przy braku wyników wyszukiwania -->
+            <div class="blog-empty-state d-none mt-4" id="blog-empty">
+              <h2 class="h3 mb-2">Brak wpisów dla tego zapytania</h2>
+              <p class="text-muted-custom mb-3">Spróbuj innego słowa kluczowego lub wróć do pełnej listy 6 poradników.</p>
+              <a class="btn btn-accent" href="blog.html">Pokaż wszystkie wpisy</a>
+            </div>
+
+            <!-- Paginacja (Bootstrap .pagination) — brak href="#" (K1, K7) -->
+            <nav class="mt-5" aria-label="Paginacja wpisów na blogu">
+              <ul class="pagination pagination-hala justify-content-center flex-wrap mb-0">
+                <li class="page-item disabled">
+                  <span class="page-link" aria-disabled="true">Poprzednia</span>
+                </li>
+                <li class="page-item active" aria-current="page">
+                  <a class="page-link" href="blog.html">1</a>
+                </li>
+                <li class="page-item disabled">
+                  <span class="page-link" aria-disabled="true">Następna</span>
+                </li>
+              </ul>
+            </nav>
+          </div>
+
+          <!-- Pasek boczny: wyszukiwarka + kategorie -->
+          <aside class="col-12 col-lg-4" aria-label="Pasek boczny bloga">
+            <div class="d-flex flex-column gap-4">
+              <!-- Wyszukiwarka -->
+              <section class="sidebar-panel" aria-labelledby="search-heading">
+                <h2 id="search-heading" class="sidebar-title">Wyszukiwarka</h2>
+                <form action="blog.html" method="get" id="blog-search-form" class="d-flex flex-column gap-2">
+                  <label for="blog-search-input" class="form-label mb-0">Szukaj w poradnikach</label>
+                  <input
+                    id="blog-search-input"
+                    name="szukaj"
+                    type="search"
+                    class="form-control form-control-hala"
+                    placeholder="Np. ceramika, felgi, skóry…"
+                  >
+                  <button type="submit" class="btn btn-accent w-100">Szukaj wpisów</button>
+                </form>
+              </section>
+
+              <!-- Kategorie -->
+              <section class="sidebar-panel" aria-labelledby="categories-heading">
+                <h2 id="categories-heading" class="sidebar-title">Kategorie</h2>
+                <ul class="list-unstyled category-list d-flex flex-column gap-2 mb-0">
+                  <li>
+                    <a class="category-link active" href="blog.html" data-cat-filter="all">
+                      <span>Wszystkie wpisy</span>
+                      <span class="category-count">6</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="category-link" href="blog.html?kategoria=poradnik" data-cat-filter="poradnik">
+                      <span>Poradnik</span>
+                      <span class="category-count">1</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="category-link" href="blog.html?kategoria=ochrona" data-cat-filter="ochrona">
+                      <span>Ochrona lakieru</span>
+                      <span class="category-count">1</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="category-link" href="blog.html?kategoria=wnetrze" data-cat-filter="wnetrze">
+                      <span>Wnętrze</span>
+                      <span class="category-count">1</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="category-link" href="blog.html?kategoria=dekontaminacja" data-cat-filter="dekontaminacja">
+                      <span>Dekontaminacja</span>
+                      <span class="category-count">1</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="category-link" href="blog.html?kategoria=korekta" data-cat-filter="korekta">
+                      <span>Korekta lakieru</span>
+                      <span class="category-count">1</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="category-link" href="blog.html?kategoria=felgi" data-cat-filter="felgi">
+                      <span>Felgi i opony</span>
+                      <span class="category-count">1</span>
+                    </a>
+                  </li>
+                </ul>
+              </section>
+
+              <!-- Skrót do sklepu -->
+              <section class="sidebar-panel" aria-labelledby="shop-promo-heading">
+                <h2 id="shop-promo-heading" class="sidebar-title">Sprawdzona chemia</h2>
+                <p class="text-muted-custom mb-3">
+                  Każdy opisany preparat znajdziesz w naszym sklepie — bez pośredników i przepłacania za etykietę.
+                </p>
+                <a class="btn btn-outline-industrial w-100" href="sklep.html">Przejdź do sklepu</a>
+              </section>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER_START (kopiuj 1:1 na wszystkie 11 stron — K14) -->
+  <footer class="footer-hala">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-12 col-lg-4">
+          <p class="footer-heading">HALA 09</p>
+          <p class="text-muted-custom mb-2">
+            Studio detailingu samochodowego i sklep z kosmetykami do pielęgnacji lakieru oraz wnętrza.
+          </p>
+          <p class="text-muted-custom small mb-0">
+            ul. Przemysłowa 44, 30-701 Kraków<br>
+            tel. +48 12 000 09 44 · kontakt@hala09.pl
+          </p>
+        </div>
+        <div class="col-6 col-md-4 col-lg-2">
+          <p class="footer-heading">Serwis</p>
+          <ul class="list-unstyled mb-0">
+            <li><a class="footer-link" href="index.html">Strona główna</a></li>
+            <li><a class="footer-link" href="blog.html">Blog</a></li>
+            <li><a class="footer-link" href="sklep.html">Sklep</a></li>
+            <li><a class="footer-link" href="kontakt.html">Kontakt</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3">
+          <p class="footer-heading">Klient</p>
+          <ul class="list-unstyled mb-0">
+            <li><a class="footer-link" href="koszyk.html">Koszyk</a></li>
+            <li><a class="footer-link" href="zamowienie.html">Zamówienie</a></li>
+            <li><a class="footer-link" href="konto.html">Moje konto</a></li>
+            <li><a class="footer-link" href="polityka-prywatnosci.html">Polityka prywatności</a></li>
+          </ul>
+        </div>
+        <div class="col-12 col-md-4 col-lg-3">
+          <p class="footer-heading">Godziny pracy</p>
+          <p class="text-muted-custom small mb-1">Poniedziałek – piątek: 08:00 – 18:00</p>
+          <p class="text-muted-custom small mb-0">Sobota: 09:00 – 14:00</p>
+        </div>
+      </div>
+      <div class="footer-bottom d-flex flex-column flex-sm-row justify-content-between gap-2">
+        <span>© 2026 HALA 09 — Projekt edukacyjny (RWD, Bootstrap 5.3)</span>
+        <span>Strona główna i katalog usług</span>
+      </div>
+    </div>
+  </footer>
+  <!-- FOOTER_END -->
+
+  <!-- Bootstrap 5.3.9 JS Bundle CDN (K6, K10) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+
+  <!-- Lekkie filtrowanie wpisów po wyszukiwarce i kategorii -->
+  <script>
+    (function () {
+      const cards = Array.from(document.querySelectorAll('#blog-grid > [data-category]'));
+      const form = document.getElementById('blog-search-form');
+      const input = document.getElementById('blog-search-input');
+      const info = document.getElementById('blog-results-info');
+      const empty = document.getElementById('blog-empty');
+      const resetBtn = document.getElementById('blog-reset-btn');
+      const catLinks = Array.from(document.querySelectorAll('[data-cat-filter]'));
+
+      function applyFilters(query, category) {
+        const q = (query || '').trim().toLowerCase();
+        const cat = (category || 'all').toLowerCase();
+        let visible = 0;
+
+        cards.forEach((card) => {
+          const matchesCat = cat === 'all' || card.dataset.category === cat;
+          const haystack = (card.dataset.title || '') + ' ' + card.textContent.toLowerCase();
+          const matchesQuery = !q || haystack.includes(q);
+          const show = matchesCat && matchesQuery;
+          card.classList.toggle('d-none', !show);
+          if (show) visible += 1;
+        });
+
+        catLinks.forEach((link) => {
+          link.classList.toggle('active', link.dataset.catFilter === cat);
+        });
+
+        info.textContent = 'Wyświetlanie: ' + visible + (visible === 1 ? ' wpisu' : ' wpisów');
+        empty.classList.toggle('d-none', visible > 0);
+        resetBtn.classList.toggle('d-none', !q && cat === 'all');
+      }
+
+      const params = new URLSearchParams(window.location.search);
+      const initialCat = params.get('kategoria') || 'all';
+      const initialQuery = params.get('szukaj') || '';
+      if (initialQuery) input.value = initialQuery;
+      applyFilters(initialQuery, initialCat);
+
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        applyFilters(input.value, 'all');
+      });
+
+      catLinks.forEach((link) => {
+        link.addEventListener('click', (e) => {
+          e.preventDefault();
+          const cat = link.dataset.catFilter;
+          input.value = '';
+          applyFilters('', cat);
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

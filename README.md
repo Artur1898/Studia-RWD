@@ -8,7 +8,7 @@ Projekt zaliczeniowy z przedmiotu **Responsive Web Design (NST)**.
 
 ## Postęp (checkpointy)
 - [x] `CP1: strona główna` (`index.html`, `style.css`, `ZASADY_PROJEKTU.md`, `img/`)
-- [ ] `CP2: blog` (`blog.html`, `single.html`)
+- [x] `CP2: blog` (`blog.html`, `single.html`, aktualizacja `style.css`, `img/blog-4..6.jpg`)
 - [ ] `CP3: sklep` (`sklep.html`, `produkt.html`, `koszyk.html`, `zamowienie.html`, `konto.html`)
 - [ ] `CP4: komplet` (`kontakt.html`, `polityka-prywatnosci.html`, `404.html`, wspólna stopka)
 - [ ] Wersja końcowa (podmiana grafik w `img/` na docelowe zdjęcia + pełna checklista K1–K16)
